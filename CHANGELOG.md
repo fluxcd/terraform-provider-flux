@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.10.2
+
+**Release date:** 2026-12-10
+
+This release includes flux2 [v2.10.2](https://github.com/fluxcd/flux2/releases/tag/v2.10.2).
+
+Please follow the [Upgrade Procedure for Flux v2.7+](https://github.com/fluxcd/flux2/discussions/5572)
+for a smooth upgrade from Flux v2.6 to the latest version.
+
 ## 1.10.1
 
 **Release date:** 2026-11-20
